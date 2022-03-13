@@ -1,0 +1,183 @@
+* `Pothos Home`_
+* `Soapy Home`_
+
+.. _`Pothos Home`: https://github.com/pothosware/PothosCore/wiki
+.. _`Soapy Home`: https://github.com/pothosware/SoapySDR/wiki
+
+--------------------------------------------
+Resources
+--------------------------------------------
+
+* `FAQ`_
+* `Build guide`_
+* `Driver guide`_
+* `SoapySDR header files`_
+* `Doxygen documentation`_
+* `Python binding support`_
+* `LuaJIT binding support`_
+* `GO binding support`_
+* `Rust binding support`_
+* `Julia binding support`_
+* `Pothos SDR Tutorial`_
+
+.. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
+.. _`Build guide`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
+.. _`Driver guide`: https://github.com/pothosware/SoapySDR/wiki/DriverGuide
+.. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
+.. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
+.. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
+.. _`LuaJIT binding support`: https://github.com/pothosware/SoapySDR/wiki/LuaJITSupport
+.. _`GO binding support`: https://github.com/pothosware/go-soapy-sdr/wiki
+.. _`Rust binding support`: https://github.com/kevinmehall/rust-soapysdr
+.. _`Julia binding support`: https://github.com/JuliaTelecom/SoapySDR.jl
+.. _`Pothos SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
+
+-----------------------------------------------------------------
+Community
+-----------------------------------------------------------------
+
+* `Help and support`_
+* `Pothos users' group`_
+* `Twitter @pothosware`_
+* `IRC chat #pothos`_
+* `Slack workspace`_
+* `Contract services`_
+* `Developer blog`_
+* `Contributing`_
+* `Donate`_
+
+.. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
+.. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
+.. _`Twitter @pothosware`: https://twitter.com/pothosware
+.. _`IRC chat #pothos`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-irc-channel
+.. _`Slack workspace`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-slack-workspace
+.. _`Contract services`: http://pothosware.com/#services
+.. _`Developer blog`: http://www.joshknows.com/blog
+.. _`Contributing`: https://github.com/pothosware/SoapySDR/wiki/Contributing
+.. _`Donate`: http://pothosware.com/#donate
+
+-----------------------------------------------------------------
+Downloads
+-----------------------------------------------------------------
+
+* `Downloads`_
+* `Windows`_
+* `OSX`_
+* `Ubuntu`_
+* `OpenSUSE`_
+
+.. _`Downloads`: https://github.com/pothosware/PothosCore/wiki/Downloads
+.. _`Ubuntu`: https://github.com/pothosware/PothosCore/wiki/Ubuntu
+.. _`Windows`: https://github.com/pothosware/PothosSDR/wiki
+.. _`OSX`: https://github.com/pothosware/homebrew-pothos/wiki
+.. _`OpenSUSE`: https://build.opensuse.org/project/show/hardware:sdr
+
+--------------------------------------------
+Modules
+--------------------------------------------
+
+* `Example support`_
+* `Remote access`_
+* `Multi device`_
+* `Device sharing`_
+* `SIMD converters`_
+* `Audio devices`_
+* `Osmo support`_
+* `NovenaRF support`_
+* `EVB7 support`_
+* `UHD support`_
+* `Blade RF support`_
+* `Hack RF support`_
+* `RTL-SDR support`_
+* `SDR Play support`_
+* `Radioberry support`_
+* `Red Pitaya support`_
+* `Lime Suite support`_
+* `Airspy support`_
+* `Airspy HF+ support`_
+* `PlutoSDR support`_
+* `Skylark Iris module`_
+* `Funcube Dongle Pro+`_
+* `IC-R8600 Receiver`_
+* `Epiq Sidekiq`_
+* `NetSDR support`_
+* `XTRX support`_
+* `RTL TCP support`_
+
+.. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
+.. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
+.. _`Multi device`: https://github.com/pothosware/SoapyMultiSDR/wiki
+.. _`Device sharing`: https://github.com/petrinm/SoapyShared
+.. _`SIMD converters`: https://github.com/pothosware/SoapyVOLKConverters/wiki
+.. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
+.. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
+.. _`NovenaRF support`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
+.. _`EVB7 support`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
+.. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
+.. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`Radioberry support`: https://github.com/pothosware/SoapySDR/wiki/Soapy-SDR-plugin-for-Radioberry
+.. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
+.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay3/wiki
+.. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
+.. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
+.. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
+.. _`Airspy HF+ support`: https://github.com/pothosware/SoapyAirspyHF/wiki
+.. _`PlutoSDR support`: https://github.com/pothosware/SoapyPlutoSDR/wiki
+.. _`Skylark Iris module`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
+.. _`Funcube Dongle Pro+`: https://github.com/pothosware/SoapyFCDPP/wiki
+.. _`IC-R8600 Receiver`: https://github.com/dmitryelj/SoapyICR8600
+.. _`Epiq Sidekiq`: https://github.com/pothosware/SoapySidekiq
+.. _`NetSDR support`: https://github.com/pothosware/SoapyNetSDR/wiki
+.. _`XTRX support`: https://github.com/xtrx-sdr/libxtrx
+.. _`RTL TCP support`: https://github.com/pothosware/SoapyRTLTCP
+
+--------------------------------------------
+Platforms
+--------------------------------------------
+
+* `Pothos SDR`_
+* `Cubic SDR`_
+* `Rx Tools`_
+* `LuaRadio`_
+* `GNURadio blocks`_
+* `Osmocom blocks`_
+* `QSpectrumAnalyzer`_
+* `RTL433 project`_
+* `Welle.io DAB/DAB+`_
+* `SDRangel analyzer`_
+* `RTLSDR-Airband`_
+* `HABDEC RTTY decoder`_
+* `LinHPSDR receiver`_
+* `HackTV transmitter`_
+* `ODR-DabMod`_
+* `QUISK SDR`_
+* `SigDigger`_
+* `Suscan`_
+* `SdrGlut`_
+* `QRadioLink`_
+* `OpenWebRX`_
+* `SDR++`_
+
+.. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
+.. _`Cubic SDR`: http://cubicsdr.com/
+.. _`Rx Tools`: https://github.com/rxseger/rx_tools
+.. _`LuaRadio`: http://luaradio.io/
+.. _`GNURadio blocks`: https://gitlab.com/librespacefoundation/gr-soapy
+.. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
+.. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
+.. _`RTL433 project`: https://github.com/merbanan/rtl_433
+.. _`Welle.io DAB/DAB+`: https://www.welle.io/
+.. _`SDRangel analyzer`: https://github.com/f4exb/sdrangel
+.. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
+.. _`HABDEC RTTY decoder`: https://github.com/ogre/habdec
+.. _`LinHPSDR receiver`: https://github.com/g0orx/linhpsdr
+.. _`HackTV transmitter`: https://github.com/fsphil/hacktv
+.. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
+.. _`QUISK SDR`: http://james.ahlstrom.name/quisk/
+.. _`SigDigger`: https://github.com/BatchDrake/SigDigger
+.. _`Suscan`: https://github.com/BatchDrake/Suscan
+.. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
+.. _`QRadioLink`: https://github.com/qradiolink/qradiolink
+.. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
+.. _`SDR++`: https://github.com/AlexandreRouma/SDRPlusPlus
