@@ -98,3 +98,5 @@ For example:
 ^^^^^^^^^^^^^^^^^^^^^^^
 Limitations
 ^^^^^^^^^^^^^^^^^^^^^^^
+
+SpyServer devices generally have a maximum session duration, after which the user will be disconnected. This is not well-communicated via the API, and you will suddenly see the session just drop, so be mindful when using the device for extended periods of time.
